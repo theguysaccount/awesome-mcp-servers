@@ -193,6 +193,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://carbonvoice.app/favicon.ico" height="14"/> [Carbon Voice](https://github.com/PhononX/cv-mcp-server)<sup><sup>⭐</sup></sup> - MCP Server that connects AI Agents to [Carbon Voice](https://getcarbon.app). Create, manage, and interact with voice messages, conversations, direct messages, folders, voice memos, AI actions and more in [Carbon Voice](https://getcarbon.app).
 - <img src="https://m2tg1pnwn0.ufs.sh/f/GMqNN8nd9I8l9tUbmif1CnFX8Baqr7mHeicYu0AULDyNVWJE" height="14"/> [ntfy](https://github.com/gitmotion/ntfy-me-mcp) - An ntfy MCP server for sending/fetching ntfy notifications to your self-hosted ntfy.sh server from AI Agents 📤 (supports secure token auth & more - use with npx or docker!)
 
+- [MCPMails](https://github.com/FlicLabs/mcpmails-mcp) - Remote Streamable HTTP MCP server (`https://mcpmails.com/mcp`) for sending real physical USPS mail (postcards, First-Class & Certified letters, MICR checks, EDDM) and managing agent email fleets with HTTP x402 Base USDC or Stripe.
 <br />
 
 ## 📈 <a name="monitoring"></a>Monitoring
